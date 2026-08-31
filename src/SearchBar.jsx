@@ -3,12 +3,7 @@ function SearchBar({ search, setSearch }) {
   return (
     <div className="search-box">
 
-      <input
-        type="text"
-        placeholder="Search product..."
-        value={search}
-        onChange={(e) => setSearch(e.target.value)}
-      />
+      <input type="text"  placeholder="Search product..."   value={search}  onChange={(e) => setSearch(e.target.value)} />
 
     </div>
   );
