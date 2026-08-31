@@ -13,11 +13,7 @@ function ProductList({ products, onDelete }) {
 
         products.map((product) => (
 
-          <ProductCard
-            key={product.id}
-            product={product}
-            onDelete={onDelete}
-          />
+          <ProductCard  key={product.id} product={product}  onDelete={onDelete} />
 
         ))
 
