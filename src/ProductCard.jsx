@@ -9,14 +9,10 @@ function ProductCard({ product, onDelete }) {
 
       <p>Category: {product.category}</p>
 
-      <button
-        onClick={() => onDelete(product.id)}
-      >
-        Delete
-      </button>
+      <button onClick={() => onDelete(product.id)}>Delete</button>
 
     </div>
   );
 }
 
-export default ProductCard;
+export default ProductCard
